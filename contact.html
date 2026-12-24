@@ -58,7 +58,6 @@
 </head>
 <body class="bg-white text-obsidian font-sans antialiased selection:bg-obsidian selection:text-white">
 
-  <!-- Navbar -->
   <header id="navbar" class="fixed top-0 inset-x-0 z-50 h-20 bg-obsidian/95 backdrop-blur-md border-b border-white/10">
     <div class="max-w-7xl mx-auto px-6 sm:px-10 h-full flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3 text-white group" aria-label="VGL Energy Home">
@@ -99,12 +98,14 @@
         <a href="academy.html" class="py-2 hover:text-white border-b border-white/10 mobile-link">Academy</a>
         <a href="index.html#audit-calculator" class="py-2 hover:text-white border-b border-white/10 mobile-link">Load Audit</a>
         <a href="contact.html" class="py-2 text-white border-b border-white/10 mobile-link">Contact</a>
+        <a href="https://wa.me/2348000000000?text=Hello%20VGL%20Energy%2C%20I%20would%20like%20to%20book%20a%20solar%20site%20audit%20in%20Lagos." target="_blank" rel="noopener" class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded-sm bg-white text-obsidian text-xs font-semibold uppercase tracking-[0.16em] mobile-link">
+          WhatsApp Site Audit
+        </a>
       </nav>
     </div>
   </header>
 
   <main class="pt-20">
-    <!-- Page Header (Obsidian) -->
     <section class="bg-obsidian text-white py-20 sm:py-24 border-b border-white/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-10">
         <div class="flex items-center gap-2.5 mb-5">
@@ -120,10 +121,8 @@
       </div>
     </section>
 
-    <!-- Structured Form + Direct Dark Contact Card (White) -->
     <section class="bg-white text-obsidian py-20 sm:py-28 border-b border-neutral-200">
       <div class="max-w-7xl mx-auto px-6 sm:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <!-- Left: Structured Lead / Audit Form -->
         <div class="lg:col-span-7 border border-neutral-200 bg-white p-6 sm:p-10">
           <div class="pb-6 mb-8 border-b border-neutral-200">
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-600 mb-2">Residential &amp; Commercial Brief</p>
@@ -204,7 +203,6 @@
           </form>
         </div>
 
-        <!-- Right: Direct Dark Contact Card & Office Block -->
         <aside class="lg:col-span-5 space-y-6">
           <div class="bg-obsidian text-white p-8 sm:p-10 border border-obsidian">
             <div class="flex items-center gap-2.5 mb-4">
@@ -250,7 +248,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="bg-obsidian text-white">
     <div class="max-w-7xl mx-auto px-6 sm:px-10 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
       <div>
@@ -292,7 +289,7 @@
     </div>
     <div class="border-t border-white/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
-        <p>&copy; <span id="year">2026</span> VGL Energy. All rights reserved.</p>
+        <p>&copy; <span id="year">2026</span> VGL Energy. All rights reserved. Built by <a href="https://proficientpush.com.ng/" target="_blank" rel="noopener" class="text-neutral-300 hover:text-white underline underline-offset-4">Proficient Push</a>.</p>
         <p>Lagos, Nigeria</p>
       </div>
     </div>
@@ -330,7 +327,6 @@
     menuBtn.addEventListener('click', () => toggleMenu());
     document.querySelectorAll('.mobile-link').forEach((l) => l.addEventListener('click', () => toggleMenu(true)));
 
-    // Structured Audit Form -> WhatsApp + Email Fallback
     const WA_NUMBER = '2348000000000';
     const EMAIL_ADDR = 'info@vglenergy.com';
     const form = document.getElementById('audit-form');
@@ -369,7 +365,7 @@
       e.preventDefault();
       syncEmailLink();
       const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(buildBrief())}`;
-      window.open(url, '_blank', 'noopener');
+      window.location.assign(url);
     });
 
     syncEmailLink();
