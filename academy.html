@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar Installation Training &amp; Academy in Lagos | VGL Energy</title>
+  <meta name="description" content="Join VGL Energy's hands-on 4-week solar installation training in Lagos. Learn load auditing, LiFePO4 battery sizing, hybrid inverters, and rooftop commissioning." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="canonical" href="https://vglenergy.com/academy.html" />
+
+  <!-- Inline SVG Favicon (VE) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='26' letter-spacing='-1'%3EVE%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_NG" />
+  <meta property="og:site_name" content="VGL Energy" />
+  <meta property="og:title" content="VGL Energy Academy | Hands-On Solar Training in Lagos" />
+  <meta property="og:description" content="Practical 4-week solar installation cohorts in Lekki, Lagos. Curriculum, upcoming cohort dates, certification, and registration." />
+  <meta property="og:url" content="https://vglenergy.com/academy.html" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80" />
+  <meta property="og:image:secure_url" content="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VGL Energy Academy hands-on electrical and solar engineering training" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VGL Energy Academy | Solar Training Lagos" />
+  <meta name="twitter:description" content="4-week intensive training in solar PV design, hybrid inverters, and LiFePO4 battery systems." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80" />
+  <meta name="twitter:image:alt" content="VGL Energy solar training cohort" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & Exact Design System Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0A0A0A',
+            charcoal: '#141414',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-obsidian font-sans antialiased selection:bg-obsidian selection:text-white">
+
+  <!-- Navbar -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 h-20 bg-obsidian/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 h-full flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 text-white group" aria-label="VGL Energy Home">
+        <span class="font-display font-extrabold text-lg uppercase tracking-[0.12em]">VGL Energy</span>
+        <span class="h-4 w-px bg-white/30" aria-hidden="true"></span>
+        <span class="hidden sm:inline text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-400 group-hover:text-white transition-colors">Solar &amp; Storage</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-300">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <a href="systems.html" class="hover:text-white transition-colors">Systems</a>
+        <a href="projects.html" class="hover:text-white transition-colors">Projects</a>
+        <a href="academy.html" class="text-white border-b border-amber-400 pb-1">Academy</a>
+        <a href="index.html#audit-calculator" class="hover:text-white transition-colors">Load Audit</a>
+        <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="#cohorts" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-sm bg-white text-obsidian text-xs font-semibold uppercase tracking-[0.16em] hover:bg-neutral-200 transition-colors">
+          Reserve Seat
+        </a>
+        <button id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center p-2 rounded-sm border border-white/20 text-white hover:bg-white/10 transition-colors">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-obsidian border-b border-white/10">
+      <nav class="max-w-7xl mx-auto px-6 py-6 flex flex-col gap-4 text-sm font-semibold uppercase tracking-[0.16em] text-neutral-300">
+        <a href="index.html" class="py-2 hover:text-white border-b border-white/10 mobile-link">Home</a>
+        <a href="systems.html" class="py-2 hover:text-white border-b border-white/10 mobile-link">Systems</a>
+        <a href="projects.html" class="py-2 hover:text-white border-b border-white/10 mobile-link">Projects</a>
+        <a href="academy.html" class="py-2 text-white border-b border-white/10 mobile-link">Academy</a>
+        <a href="index.html#audit-calculator" class="py-2 hover:text-white border-b border-white/10 mobile-link">Load Audit</a>
+        <a href="contact.html" class="py-2 hover:text-white border-b border-white/10 mobile-link">Contact</a>
+        <a href="https://wa.me/2348000000000?text=Hello%20VGL%20Energy%20Academy%2C%20I%20would%20like%20to%20register%20for%20the%20next%20solar%20training%20cohort." target="_blank" rel="noopener" class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded-sm bg-white text-obsidian text-xs font-semibold uppercase tracking-[0.16em] mobile-link">
+          WhatsApp Registration
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- Hero Header (Obsidian) -->
+    <section class="bg-obsidian text-white py-20 sm:py-28 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="flex items-center gap-2.5 mb-5">
+            <span class="w-1.5 h-1.5 bg-amber-400 inline-block" aria-hidden="true"></span>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">VGL Energy Academy &middot; Lagos</span>
+          </div>
+          <h1 class="font-display font-bold text-4xl sm:text-6xl tracking-[-0.03em] leading-[1.06]">
+            Practical solar engineering training built on live sites.
+          </h1>
+          <p class="mt-6 text-base sm:text-lg text-neutral-400 leading-relaxed max-w-2xl">
+            Move beyond theory in 4 intensive weeks. Learn residential and commercial load auditing, hybrid inverter configuration, LiFePO4 battery diagnostics, and safe rooftop commissioning from practicing Lagos engineers.
+          </p>
+          <div class="mt-9 flex flex-col sm:flex-row gap-4">
+            <a href="#cohorts" class="inline-flex items-center justify-center px-7 py-4 rounded-sm bg-white text-obsidian text-xs font-semibold uppercase tracking-[0.18em] hover:bg-neutral-200 transition-colors">
+              View Upcoming Cohorts
+            </a>
+            <a href="#curriculum" class="inline-flex items-center justify-center px-7 py-4 rounded-sm border border-white/30 text-white text-xs font-semibold uppercase tracking-[0.18em] hover:bg-white/10 transition-colors">
+              Inspect Curriculum
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="aspect-[4/3] border border-white/15 overflow-hidden bg-charcoal">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Engineers inspecting solar electrical panels during practical training" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Week Curriculum (White) -->
+    <section id="curriculum" class="bg-white text-obsidian py-20 sm:py-28 border-b border-neutral-200">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10">
+        <div class="max-w-2xl mb-14">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-600 mb-3">4-Week Syllabus</p>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.03em] leading-[1.08]">
+            Structured modules from sizing to commissioning.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 border border-neutral-200 divide-y md:divide-y-0 md:grid-rows-2">
+          <div class="p-8 sm:p-10 md:border-r md:border-b border-neutral-200">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Week 01</span>
+            <h3 class="mt-3 font-display font-bold text-2xl tracking-[-0.02em]">Load Auditing &amp; System Sizing</h3>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">
+              Running vs. surge wattage calculations, power factor corrections, peak sun hour estimation for Lagos, roof shading analysis, and Bill of Quantities (BOQ) preparation.
+            </p>
+          </div>
+          <div class="p-8 sm:p-10 md:border-b border-neutral-200">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Week 02</span>
+            <h3 class="mt-3 font-display font-bold text-2xl tracking-[-0.02em]">DC/AC Protection &amp; Wiring Standards</h3>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">
+              Cable gauge sizing, voltage drop limits, MC4 crimping, DC isolators, Class II surge arresters, earthing pits, and distribution board integration.
+            </p>
+          </div>
+          <div class="p-8 sm:p-10 md:border-r border-neutral-200">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Week 03</span>
+            <h3 class="mt-3 font-display font-bold text-2xl tracking-[-0.02em]">Hybrid Inverters &amp; LiFePO4 Storage</h3>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">
+              MPPT string design, parallel inverter synchronization, BMS communication cables, charging profiles, remote monitoring setup, and fault diagnostics.
+            </p>
+          </div>
+          <div class="p-8 sm:p-10">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Week 04</span>
+            <h3 class="mt-3 font-display font-bold text-2xl tracking-[-0.02em]">Live Field Installation &amp; Certification</h3>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">
+              Supervised rooftop mounting and commissioning on an active Lagos site, client handover documentation, safety sign-off, and final practical assessment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Cohorts & Tuition (Neutral-50) -->
+    <section id="cohorts" class="bg-neutral-50 text-obsidian py-20 sm:py-28 border-b border-neutral-200">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10">
+        <div class="max-w-2xl mb-14">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-600 mb-3">2027 Cohort Schedule</p>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.03em] leading-[1.08]">
+            Small-group cohorts capped at 12 participants.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="bg-white border border-neutral-200 p-8 flex flex-col justify-between hover:border-obsidian transition-colors">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-neutral-600">Cohort 01 &middot; Weekday Track</span>
+                <span class="text-xs font-semibold uppercase tracking-[0.16em] text-obsidian border border-neutral-300 px-2.5 py-1">Jan 18 – Feb 12</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl tracking-[-0.02em]">Full-Time Intensive</h3>
+              <p class="mt-3 text-sm text-neutral-600 leading-relaxed">
+                Monday – Thursday, 9:30 AM – 3:30 PM at our Lekki Phase 1 training lab and live Lagos installation sites.
+              </p>
+              <div class="mt-6 pt-6 border-t border-neutral-200">
+                <p class="text-xs uppercase tracking-[0.16em] text-neutral-600">Tuition Fee (Incl. Certificate &amp; Field Kit)</p>
+                <p class="font-display font-bold text-3xl tracking-[-0.02em] mt-1">₦350,000</p>
+              </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-neutral-200">
+              <a href="https://wa.me/2348000000000?text=Hello%20VGL%20Energy%20Academy%2C%20I%20want%20to%20reserve%20a%20seat%20for%20Cohort%2001%20(Weekday%20Track%2C%20Jan%2018%20-%20Feb%2012)." target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-sm bg-obsidian text-white text-xs font-semibold uppercase tracking-[0.18em] hover:bg-charcoal transition-colors">
+                Reserve Seat via WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-obsidian text-white border border-obsidian p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-amber-400">
+                  <span class="w-1.5 h-1.5 bg-amber-400" aria-hidden="true"></span>
+                  Cohort 02 &middot; Executive Weekend
+                </span>
+                <span class="text-xs font-semibold uppercase tracking-[0.16em] text-white border border-white/25 px-2.5 py-1">Feb 6 – Mar 14</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl tracking-[-0.02em]">Weekend Practical Track</h3>
+              <p class="mt-3 text-sm text-neutral-400 leading-relaxed">
+                Saturdays &amp; Sundays (6 weekends), 10:00 AM – 4:00 PM. Built for working electrical engineers, facility managers, and business owners.
+              </p>
+              <div class="mt-6 pt-6 border-t border-white/15">
+                <p class="text-xs uppercase tracking-[0.16em] text-neutral-400">Tuition Fee (Incl. Certificate &amp; Field Kit)</p>
+                <p class="font-display font-bold text-3xl tracking-[-0.02em] mt-1">₦385,000</p>
+              </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-white/15">
+              <a href="https://wa.me/2348000000000?text=Hello%20VGL%20Energy%20Academy%2C%20I%20want%20to%20reserve%20a%20seat%20for%20Cohort%2002%20(Weekend%20Track%2C%20Feb%206%20-%20Mar%2014)." target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-sm bg-white text-obsidian text-xs font-semibold uppercase tracking-[0.18em] hover:bg-neutral-200 transition-colors">
+                Reserve Weekend Seat
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (White) -->
+    <section class="bg-white text-obsidian py-20 sm:py-24 border-b border-neutral-200">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-600 mb-3">Alumni Feedback</p>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-[-0.03em] mb-12">Built for real field readiness.</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <blockquote class="border border-neutral-200 p-8 bg-neutral-50">
+            <p class="text-sm text-neutral-600 leading-relaxed">
+              &ldquo;I had installed small 2.5 kVA inverters before, but VGL Energy Academy taught me proper LiFePO4 BMS pairing, surge protection, and how to quote commercial clients accurately without under-sizing.&rdquo;
+            </p>
+            <footer class="mt-5 pt-4 border-t border-neutral-200 text-xs font-semibold uppercase tracking-[0.14em] text-obsidian">
+              Chidi O. &mdash; Electrical Contractor, Ikeja
+            </footer>
+          </blockquote>
+          <blockquote class="border border-neutral-200 p-8 bg-neutral-50">
+            <p class="text-sm text-neutral-600 leading-relaxed">
+              &ldquo;Week four on an actual Lekki duplex installation was worth the tuition alone. I completed my first 10 kVA hybrid commissioning independently two weeks after graduation.&rdquo;
+            </p>
+            <footer class="mt-5 pt-4 border-t border-neutral-200 text-xs font-semibold uppercase tracking-[0.14em] text-obsidian">
+              Tunde A. &mdash; Solar Project Engineer, Lekki
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academy FAQ Accordion (Neutral-50) -->
+    <section class="bg-neutral-50 text-obsidian py-20 sm:py-28 border-b border-neutral-200">
+      <div class="max-w-4xl mx-auto px-6 sm:px-10">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-[-0.03em] mb-10">Academy FAQ</h2>
+        <div class="border-t border-neutral-300 divide-y divide-neutral-300">
+          <div class="faq-item">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-6">
+              <span class="font-display font-semibold text-lg">Do I need an engineering degree to enroll?</span>
+              <span class="faq-icon text-2xl font-light shrink-0">+</span>
+            </button>
+            <div class="faq-panel hidden pb-6 text-sm text-neutral-600 leading-relaxed">
+              No. Basic familiarity with electrical concepts is helpful, but Week 1 covers foundational AC/DC principles, safety protocols, and step-by-step sizing calculations suitable for beginners and practicing technicians alike.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-6">
+              <span class="font-display font-semibold text-lg">Is a certificate awarded upon completion?</span>
+              <span class="faq-icon text-2xl font-light shrink-0">+</span>
+            </button>
+            <div class="faq-panel hidden pb-6 text-sm text-neutral-600 leading-relaxed">
+              Yes. Participants who attend all practical modules and pass the Week 4 field assessment receive a VGL Energy Certificate of Technical Competence.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-6">
+              <span class="font-display font-semibold text-lg">Can tuition be paid in installments?</span>
+              <span class="faq-icon text-2xl font-light shrink-0">+</span>
+            </button>
+            <div class="faq-panel hidden pb-6 text-sm text-neutral-600 leading-relaxed">
+              A 60% deposit confirms your seat in the cohort, with the remaining 40% due before the start of Week 2. Message us on WhatsApp to confirm seat availability.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-obsidian text-white">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <div class="flex items-center gap-3 text-white mb-4">
+          <span class="font-display font-extrabold text-lg uppercase tracking-[0.12em]">VGL Energy</span>
+          <span class="h-4 w-px bg-white/30" aria-hidden="true"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-400">Lagos</span>
+        </div>
+        <p class="text-sm text-neutral-400 leading-relaxed">
+          Hybrid solar installations, lithium storage, and hands-on technical training in Lagos.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-white mb-4">Navigation</h3>
+        <ul class="space-y-3 text-sm text-neutral-400">
+          <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="systems.html" class="hover:text-white transition-colors">Systems &amp; Matrix</a></li>
+          <li><a href="projects.html" class="hover:text-white transition-colors">Project Portfolio</a></li>
+          <li><a href="academy.html" class="hover:text-white transition-colors">Training &amp; Academy</a></li>
+          <li><a href="contact.html" class="hover:text-white transition-colors">Contact &amp; Audit Form</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-white mb-4">Training Lab</h3>
+        <ul class="space-y-3 text-sm text-neutral-400">
+          <li>14 Admiralty Way, Lekki Phase 1</li>
+          <li>Lagos State, Nigeria</li>
+          <li>Mon – Sat: 8:30 AM – 6:00 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-white mb-4">Direct Contact</h3>
+        <ul class="space-y-3 text-sm text-neutral-400">
+          <li><a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="hover:text-white transition-colors">WhatsApp: +234 800 000 0000</a></li>
+          <li><a href="mailto:info@vglenergy.com" class="hover:text-white transition-colors">info@vglenergy.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-6 sm:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+        <p>&copy; <span id="year">2026</span> VGL Energy. All rights reserved.</p>
+        <p>Lagos, Nigeria</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a
+    href="https://wa.me/2348000000000?text=Hello%20VGL%20Energy%20Academy%2C%20I%20have%20a%20question%20about%20the%20upcoming%20solar%20training%20cohort."
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with VGL Energy Academy on WhatsApp"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 px-4 py-3 rounded-sm bg-obsidian border border-white/20 text-white text-xs font-semibold uppercase tracking-[0.14em] shadow-xl hover:bg-charcoal transition-colors"
+  >
+    <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.59 5.97L0 24l6.26-1.64a11.92 11.92 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.95 0-3.19-1.24-6.19-3.49-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.62-.24-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.85-9.9 9.85Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+    <span class="hidden sm:inline">Academy WhatsApp</span>
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    function toggleMenu(forceClose = false) {
+      const isClosed = forceClose ? true : !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', isClosed);
+      iconOpen.classList.toggle('hidden', !isClosed);
+      iconClose.classList.toggle('hidden', isClosed);
+      menuBtn.setAttribute('aria-expanded', String(!isClosed));
+    }
+    menuBtn.addEventListener('click', () => toggleMenu());
+    document.querySelectorAll('.mobile-link').forEach((l) => l.addEventListener('click', () => toggleMenu(true)));
+
+    const faqTriggers = document.querySelectorAll('.faq-trigger');
+    faqTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+        faqTriggers.forEach((other) => {
+          other.setAttribute('aria-expanded', 'false');
+          other.nextElementSibling.classList.add('hidden');
+          other.querySelector('.faq-icon').textContent = '+';
+        });
+        if (!isExpanded) {
+          trigger.setAttribute('aria-expanded', 'true');
+          trigger.nextElementSibling.classList.remove('hidden');
+          trigger.querySelector('.faq-icon').textContent = '−';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
