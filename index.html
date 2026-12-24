@@ -86,14 +86,12 @@
   <!-- Navbar -->
   <header id="navbar" class="fixed top-0 inset-x-0 z-50 h-20 bg-obsidian/95 backdrop-blur-md border-b border-white/10 transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-6 sm:px-10 h-full flex items-center justify-between">
-      <!-- Wordmark -->
       <a href="index.html" class="flex items-center gap-3 text-white group" aria-label="VGL Energy Home">
         <span class="font-display font-extrabold text-lg uppercase tracking-[0.12em]">VGL Energy</span>
         <span class="h-4 w-px bg-white/30" aria-hidden="true"></span>
         <span class="hidden sm:inline text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-400 group-hover:text-white transition-colors">Solar &amp; Storage</span>
       </a>
 
-      <!-- Desktop Navigation -->
       <nav class="hidden lg:flex items-center gap-8 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-300">
         <a href="index.html" class="text-white border-b border-amber-400 pb-1">Home</a>
         <a href="systems.html" class="hover:text-white transition-colors">Systems</a>
@@ -103,7 +101,6 @@
         <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
       </nav>
 
-      <!-- Desktop CTA + Mobile Toggle -->
       <div class="flex items-center gap-4">
         <a href="contact.html" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-sm bg-white text-obsidian text-xs font-semibold uppercase tracking-[0.16em] hover:bg-neutral-200 transition-colors">
           Book Site Audit
@@ -119,7 +116,6 @@
       </div>
     </div>
 
-    <!-- Mobile Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden bg-obsidian border-b border-white/10">
       <nav class="max-w-7xl mx-auto px-6 py-6 flex flex-col gap-4 text-sm font-semibold uppercase tracking-[0.16em] text-neutral-300">
         <a href="index.html" class="py-2 text-white border-b border-white/10 mobile-link">Home</a>
@@ -146,7 +142,6 @@
       <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/65 to-black/35" aria-hidden="true"></div>
       <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-black/40" aria-hidden="true"></div>
 
-      <!-- Hero Content -->
       <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 w-full pt-20 pb-16 sm:pt-28 sm:pb-24">
         <div class="max-w-3xl">
           <div class="flex items-center gap-2.5 mb-6">
@@ -170,7 +165,6 @@
         </div>
       </div>
 
-      <!-- Bottom-Anchored 3-Column Proof Strip -->
       <div class="relative z-10 border-t border-white/15 bg-obsidian/70 backdrop-blur-sm">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/15">
           <div class="py-6 sm:pr-8">
@@ -205,7 +199,6 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <!-- Tier 1: Residential Essential -->
           <div class="border border-neutral-200 bg-white p-8 flex flex-col justify-between hover:border-obsidian transition-colors">
             <div>
               <div class="flex items-center justify-between mb-6">
@@ -235,7 +228,6 @@
             </div>
           </div>
 
-          <!-- Tier 2 (Flagship Inverted): Executive Hybrid -->
           <div class="bg-obsidian text-white p-8 flex flex-col justify-between border border-obsidian">
             <div>
               <div class="flex items-center justify-between mb-6">
@@ -268,7 +260,6 @@
             </div>
           </div>
 
-          <!-- Tier 3: Commercial EPC -->
           <div class="border border-neutral-200 bg-white p-8 flex flex-col justify-between hover:border-obsidian transition-colors">
             <div>
               <div class="flex items-center justify-between mb-6">
@@ -338,7 +329,7 @@
     </section>
 
     <!-- Lead-Capturing Solar Audit Calculator -->
-    <section id="audit-calculator" class="bg-obsidian text-white py-20 sm:py-28 border-b border-white/10">
+    <section id="audit-calculator" class="scroll-mt-24 bg-obsidian text-white py-20 sm:py-28 border-b border-white/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-10">
         <div class="max-w-3xl mb-12">
           <div class="flex items-center gap-2.5 mb-3">
@@ -354,18 +345,14 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <!-- Left: Appliance Stepper List -->
           <div class="lg:col-span-7 bg-charcoal border border-white/10 p-6 sm:p-8">
             <div class="flex items-center justify-between pb-4 mb-6 border-b border-white/10">
               <span class="text-xs font-semibold uppercase tracking-[0.18em] text-neutral-300">Select Appliances</span>
               <span class="text-xs text-neutral-400">Typical Daily Use Included</span>
             </div>
-            <div id="appliance-list" class="divide-y divide-white/10">
-              <!-- Populated by JS -->
-            </div>
+            <div id="appliance-list" class="divide-y divide-white/10"></div>
           </div>
 
-          <!-- Right: Sticky Summary Card -->
           <div class="lg:col-span-5 lg:sticky lg:top-28 bg-charcoal border border-white/15 p-6 sm:p-8">
             <div class="flex items-center justify-between pb-4 border-b border-white/10">
               <span class="text-xs font-semibold uppercase tracking-[0.18em] text-amber-400">Live Audit Estimate</span>
@@ -397,13 +384,11 @@
               *Includes a 25% inverter headroom buffer and assumes LiFePO4 80% usable depth of discharge for overnight Lagos autonomy. Final sizing is confirmed after an on-site audit.
             </p>
 
-            <!-- Active Summary -->
             <div class="mt-5 pt-4 border-t border-white/10">
               <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-neutral-400 mb-2">Active Selection</p>
               <p id="calc-summary" class="text-xs text-neutral-300 leading-relaxed">No appliances selected yet. Tap + to begin your audit.</p>
             </div>
 
-            <!-- Optional Name / Location for Lead Capture -->
             <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
               <input id="calc-name" type="text" placeholder="Your Name (optional)" class="w-full px-3.5 py-2.5 rounded-sm bg-obsidian border border-white/15 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-amber-400" />
               <input id="calc-location" type="text" placeholder="Lagos Area (e.g., Lekki)" class="w-full px-3.5 py-2.5 rounded-sm bg-obsidian border border-white/15 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-amber-400" />
@@ -436,7 +421,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <!-- Project 1 -->
           <article class="group border border-neutral-200 bg-white flex flex-col justify-between hover:border-obsidian transition-colors">
             <div>
               <div class="aspect-[16/10] overflow-hidden bg-neutral-100 border-b border-neutral-200">
@@ -459,7 +443,6 @@
             </div>
           </article>
 
-          <!-- Project 2 -->
           <article class="group border border-neutral-200 bg-white flex flex-col justify-between hover:border-obsidian transition-colors">
             <div>
               <div class="aspect-[16/10] overflow-hidden bg-neutral-100 border-b border-neutral-200">
@@ -482,7 +465,6 @@
             </div>
           </article>
 
-          <!-- Project 3 -->
           <article class="group border border-neutral-200 bg-white flex flex-col justify-between hover:border-obsidian transition-colors">
             <div>
               <div class="aspect-[16/10] overflow-hidden bg-neutral-100 border-b border-neutral-200">
@@ -593,7 +575,6 @@
 
   <!-- Footer -->
   <footer class="bg-obsidian text-white">
-    <!-- Closing CTA Band -->
     <div class="border-b border-white/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-10 py-16 sm:py-20 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
         <div class="max-w-2xl">
@@ -613,7 +594,6 @@
       </div>
     </div>
 
-    <!-- Footer Grid -->
     <div class="max-w-7xl mx-auto px-6 sm:px-10 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
       <div>
         <div class="flex items-center gap-3 text-white mb-4">
@@ -657,10 +637,9 @@
       </div>
     </div>
 
-    <!-- Copyright Bar -->
     <div class="border-t border-white/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
-        <p>&copy; <span id="year">2026</span> VGL Energy. All rights reserved.</p>
+        <p>&copy; <span id="year">2026</span> VGL Energy. All rights reserved. Built by <a href="https://proficientpush.com.ng/" target="_blank" rel="noopener" class="text-neutral-300 hover:text-white underline underline-offset-4">Proficient Push</a>.</p>
         <p>Serving Lekki, Victoria Island, Ikoyi, Ikeja &amp; Mainland Lagos</p>
       </div>
     </div>
@@ -680,12 +659,9 @@
     <span class="hidden sm:inline">WhatsApp Audit</span>
   </a>
 
-  <!-- Vanilla ES6 JavaScript -->
   <script>
-    // Set current year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Mobile Menu Toggle (auto-closes on anchor click)
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const iconOpen = document.getElementById('menu-icon-open');
@@ -711,7 +687,6 @@
       link.addEventListener('click', () => toggleMenu(true));
     });
 
-    // Lead-Capturing Solar Audit Calculator
     const appliances = [
       { id: 'led', name: 'LED Lighting Points', watts: 15, hours: 10, qty: 10 },
       { id: 'fan', name: 'Ceiling / Standing Fans', watts: 65, hours: 10, qty: 3 },
@@ -740,7 +715,7 @@
 
     function suggestInverterKVA(totalWatts) {
       if (totalWatts === 0) return 0;
-      const requiredKVA = (totalWatts * 1.25) / 800; // 25% buffer, 0.8 power factor
+      const requiredKVA = (totalWatts * 1.25) / 800;
       const standardSizes = [3.5, 5, 7.5, 10, 15, 20, 30, 50];
       for (const size of standardSizes) {
         if (requiredKVA <= size) return size;
@@ -762,17 +737,17 @@
           </div>
         </div>
       `).join('');
-
-      document.querySelectorAll('.stepper-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const i = Number(btn.dataset.idx);
-          const dir = Number(btn.dataset.dir);
-          appliances[i].qty = Math.max(0, appliances[i].qty + dir);
-          renderAppliances();
-          updateEstimate();
-        });
-      });
     }
+
+    listEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('.stepper-btn');
+      if (!btn) return;
+      const i = Number(btn.dataset.idx);
+      const dir = Number(btn.dataset.dir);
+      appliances[i].qty = Math.max(0, appliances[i].qty + dir);
+      renderAppliances();
+      updateEstimate();
+    });
 
     function updateEstimate() {
       let totalWatts = 0;
@@ -832,7 +807,6 @@
     renderAppliances();
     updateEstimate();
 
-    // FAQ Accordion (auto-closes sibling panels)
     const faqTriggers = document.querySelectorAll('.faq-trigger');
     faqTriggers.forEach((trigger) => {
       trigger.addEventListener('click', () => {
